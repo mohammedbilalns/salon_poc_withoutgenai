@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f8f6f1">
+  <meta name="description" content="Fit photographed hairstyles to your own portrait in a private salon consultation.">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+  <title>Atelier — The Hair Studio</title>
+</head>
+<body>
+<header class="masthead">
+  <div class="wordmark">Atelier<span>.</span></div>
+  <span class="mast-rule"></span><span class="mast-title">The hair studio</span>
+  <button id="finish" class="quiet" hidden>Finish & clear <span aria-hidden="true">×</span></button>
+</header>
+<main>
+  <section id="welcome" class="landing">
+    <div class="intro">
+      <p class="eyebrow">Virtual consultation</p>
+      <h1>The fitting<br><em>room.</em></h1>
+      <p class="deck">See a new cut on your own face. Try photographed hairstyles, compare the fit, and take your favorite to your stylist.</p>
+      <div class="actions"><button id="start" class="primary">Use my photo <b>↗</b></button><button id="demo" class="secondary" disabled>Try a studio portrait <b>→</b></button></div>
+      <p class="privacy">Your photo stays on this device. Finish clears it, as does five minutes of inactivity.</p>
+    </div>
+    <figure class="lookbook">
+      <div class="cover-frame"><img id="cover" src="assets/demo/after.jpg" alt="Studio portrait with the featured hairstyle fitted"><div class="switch cover-switch" aria-label="Featured portrait"><button data-cover="before" aria-pressed="false">Before</button><button data-cover="after" aria-pressed="true">Try-on</button></div></div>
+      <figcaption><span>Studio fitting</span><em id="coverName"></em></figcaption>
+    </figure>
+  </section>
+  <section id="capture" class="page capture" hidden>
+    <div class="page-title"><p class="eyebrow">Your portrait</p><h2>Set up your <em>photo.</em></h2></div>
+    <div class="capture-layout">
+      <div class="photo-frame">
+        <div id="empty"><span class="face-guide" aria-hidden="true"></span><p>Center your face here</p></div>
+        <video id="video" autoplay muted playsinline hidden></video>
+        <canvas id="crop" width="800" height="1000" hidden aria-label="Cropped portrait"></canvas>
+      </div>
+      <div class="capture-options">
+        <h3>Face the camera</h3><p>Use even lighting, pull your hair back, and leave space above your head. Keep your face, neck, and shoulders in the frame.</p>
+        <div class="actions"><button id="openCamera" class="primary">Open camera <b>◎</b></button><button id="upload" class="secondary">Choose a photo <b>↑</b></button><input id="file" type="file" accept="image/*" hidden></div>
+        <button id="shutter" class="primary wide" hidden>Take photo <b>◎</b></button>
+        <fieldset id="cropTools" hidden><legend>Frame your portrait</legend>
+          <label>Zoom <input id="zoom" type="range" min="100" max="220" value="100"></label>
+          <label>Horizontal position <input id="panX" type="range" min="-100" max="100" value="0"></label>
+          <label>Vertical position <input id="panY" type="range" min="-100" max="100" value="0"></label>
+        </fieldset>
+        <button id="fit" class="primary wide" hidden>Open style library <b>→</b></button>
+        <p id="captureStatus" role="status" class="status"></p>
+      </div>
+    </div>
+  </section>
+  <section id="studio" class="page" hidden>
+    <div class="studio-heading"><div><p class="eyebrow">Hairstyle try-on</p><h2>Your <em>fitting.</em></h2></div><button id="change" class="quiet">Change photo ↗</button></div>
+    <div class="workbench">
+      <section class="work-preview">
+        <div class="preview-head"><span class="eyebrow">Mirror</span><div class="switch"><button data-mode="before">Before</button><button data-mode="after">After</button><button data-mode="compare">Compare</button></div></div>
+        <div id="single"><canvas id="mirror" width="800" height="1000" tabindex="0" aria-label="Hairstyle preview. Drag or use arrow keys to move the hair."></canvas></div>
+        <div id="pair" hidden><figure><canvas id="left" width="800" height="1000"></canvas><figcaption id="leftName"></figcaption></figure><figure><canvas id="right" width="800" height="1000"></canvas><figcaption id="rightName"></figcaption></figure></div>
+        <p id="fitStatus" class="status" role="status"></p>
+      </section>
+      <section class="collection"><div class="collection-title"><h3>Style library</h3><span id="count"></span></div>
+        <label class="sr" for="filter">Filter by length</label><select id="filter"><option value="">All lengths</option><option>Short</option><option>Medium</option><option>Long</option></select>
+        <div id="styles" class="tiles"></div>
+      </section>
+      <aside class="settings">
+        <p class="eyebrow">Selected look</p><h3 id="name"></h3><p id="description"></p>
+        <div class="facts"><div><span>Texture</span><strong id="texture"></strong></div><div><span>Service</span><strong id="service"></strong></div></div>
+        <fieldset><legend>Adjust the fit</legend>
+          <label>Size <output id="sizeValue"></output><input id="size" type="range" min="60" max="170" value="100"></label>
+          <label>Angle <output id="angleValue"></output><input id="angle" type="range" min="-35" max="35" value="0"></label>
+          <label class="check"><input id="isolate" type="checkbox"> Studio backdrop</label>
+          <button id="resetFit" class="quiet">Reset placement</button>
+        </fieldset>
+        <button id="tryStyle" class="primary wide">Send photo to Grok <b>↗</b></button>
+        <p class="privacy" id="aiConsent">Selecting this sends your portrait and selected hairstyle to xAI for processing. Each try-on can incur an API charge. Results are returned to this device and cleared when you finish.</p>
+        <button id="pin" class="secondary wide">Pin for comparison</button>
+        <button id="consult" class="secondary wide">Show my stylist <b>↗</b></button>
+      </aside>
+    </div>
+  </section>
+</main>
+<dialog id="card"><button id="close" aria-label="Close style card" class="close">×</button><p class="eyebrow">Consultation card</p><h2 id="cardName"></h2><div class="card-layout"><canvas id="result" width="800" height="1000"></canvas><div><h3 id="cardService"></h3><p id="cardDescription"></p><p>Discuss length, density and the side and back views with your stylist.</p><button id="save" class="secondary wide">Download preview ↓</button><button id="end" class="primary wide">Finish & clear</button></div></div></dialog>
+<p id="notice" role="status" hidden></p>
+<script type="module" src="app.js"></script>
+</body></html>

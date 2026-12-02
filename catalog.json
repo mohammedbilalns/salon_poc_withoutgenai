@@ -1,0 +1,185 @@
+{
+  "version": 2,
+  "styles": [
+    {
+      "id": "curl-bob",
+      "name": "The Curl Bob",
+      "length": "Short",
+      "texture": "Curly",
+      "service": "Rounded bob cut",
+      "description": "Defined curls sit close to the jaw, with a soft side part and volume at the temples.",
+      "image": "assets/cuts/curl-bob.webp",
+      "thumbnail": "assets/cuts/curl-bob-portrait.jpg",
+      "frame": {
+        "x": 216.95877987146378,
+        "y": 247.85103738307953,
+        "width": 251.39895988823739,
+        "height": 292.17766415667325,
+        "angle": 0.11879075840412102
+      },
+      "source": "https://www.pexels.com/photo/1181686/"
+    },
+    {
+      "id": "glass-lob",
+      "name": "The Glass Lob",
+      "length": "Medium",
+      "texture": "Straight",
+      "service": "Blunt lob cut",
+      "description": "A smooth center part meets a clean shoulder-skimming edge.",
+      "image": "assets/cuts/glass-lob.webp",
+      "thumbnail": "assets/cuts/glass-lob-portrait.jpg",
+      "frame": {
+        "x": 228.8397710621357,
+        "y": 276.11212515830994,
+        "width": 244.53897469568804,
+        "height": 287.78520349368773,
+        "angle": 0.22965926751755397
+      },
+      "source": "https://www.pexels.com/photo/14795560/"
+    },
+    {
+      "id": "swept-pixie",
+      "name": "Swept Pixie",
+      "length": "Short",
+      "texture": "Straight",
+      "service": "Scissor crop",
+      "description": "A tapered silhouette and a broken fringe open up the cheeks.",
+      "image": "assets/cuts/swept-pixie.webp",
+      "thumbnail": "assets/cuts/swept-pixie-portrait.jpg",
+      "frame": {
+        "x": 207.9956932067871,
+        "y": 391.13323652744293,
+        "width": 330.0963352721096,
+        "height": 430.49874431054343,
+        "angle": -0.024276949270197242
+      },
+      "source": "https://www.pexels.com/photo/17217971/"
+    },
+    {
+      "id": "halo-curls",
+      "name": "Halo Curls",
+      "length": "Short",
+      "texture": "Coily",
+      "service": "Round curl shaping",
+      "description": "A full, rounded crown with small curls framing the forehead.",
+      "image": "assets/cuts/halo-curls.webp",
+      "thumbnail": "assets/cuts/halo-curls-portrait.jpg",
+      "frame": {
+        "x": 162.75590205192566,
+        "y": 173.6257662922144,
+        "width": 154.49205604476063,
+        "height": 169.71014838374444,
+        "angle": 0.13127999972397458
+      },
+      "source": "https://www.pexels.com/photo/1181519/"
+    },
+    {
+      "id": "platinum-wave",
+      "name": "Platinum Wave",
+      "length": "Medium",
+      "texture": "Wavy",
+      "service": "Wave set and finish",
+      "description": "A deep side sweep and sculpted bends frame the cheekbones.",
+      "image": "assets/cuts/platinum-wave.webp",
+      "thumbnail": "assets/cuts/platinum-wave-portrait.jpg",
+      "frame": {
+        "x": 382.5670652985573,
+        "y": 360.77843375504017,
+        "width": 330.0212435371391,
+        "height": 379.43164956720153,
+        "angle": -0.29020886869425866
+      },
+      "source": "https://www.pexels.com/photo/29992631/"
+    },
+    {
+      "id": "brushed-layers",
+      "name": "Brushed Layers",
+      "length": "Medium",
+      "texture": "Wavy",
+      "service": "Layered cut",
+      "description": "Shoulder-length texture sweeps back from the hairline.",
+      "image": "assets/cuts/brushed-layers.webp",
+      "thumbnail": "assets/cuts/brushed-layers-portrait.jpg",
+      "frame": {
+        "x": 354.7362924218178,
+        "y": 329.9275386929512,
+        "width": 303.79267799550894,
+        "height": 365.5219826312455,
+        "angle": -0.061980949624348906
+      },
+      "source": "https://www.pexels.com/photo/774909/"
+    },
+    {
+      "id": "copper-layers",
+      "name": "Copper Layers",
+      "length": "Long",
+      "texture": "Wavy",
+      "service": "Long layered cut",
+      "description": "Soft copper lengths curve away from an open center part.",
+      "image": "assets/cuts/copper-layers.webp",
+      "thumbnail": "assets/cuts/copper-layers-portrait.jpg",
+      "frame": {
+        "x": 227.39192485809326,
+        "y": 183.65431880950928,
+        "width": 165.00188397696948,
+        "height": 209.8223965059093,
+        "angle": 0.014671504621568021
+      },
+      "source": "https://www.pexels.com/photo/733872/"
+    },
+    {
+      "id": "quiff",
+      "name": "The High Quiff",
+      "length": "Short",
+      "texture": "Straight",
+      "service": "Taper and quiff",
+      "description": "A lifted front and close sides add height through the crown.",
+      "image": "assets/cuts/quiff.webp",
+      "thumbnail": "assets/cuts/quiff-portrait.jpg",
+      "frame": {
+        "x": 220.40346539020538,
+        "y": 350.6352037191391,
+        "width": 297.23589358536515,
+        "height": 373.601848527987,
+        "angle": -0.03362344241388219
+      },
+      "source": "https://www.pexels.com/photo/1516680/"
+    },
+    {
+      "id": "rose-fringe",
+      "name": "Rose Fringe",
+      "length": "Short",
+      "texture": "Straight",
+      "service": "Fringe cut",
+      "description": "A bright, textured fringe falls across the brow.",
+      "image": "assets/cuts/rose-fringe.webp",
+      "thumbnail": "assets/cuts/rose-fringe-portrait.jpg",
+      "frame": {
+        "x": 247.36582694202662,
+        "y": 377.9836617857218,
+        "width": 329.9216674649099,
+        "height": 404.10531269245143,
+        "angle": -0.04550986632337064
+      },
+      "source": "https://www.pexels.com/photo/6209071/"
+    },
+    {
+      "id": "side-part",
+      "name": "Classic Side Part",
+      "length": "Short",
+      "texture": "Straight",
+      "service": "Tapered side part",
+      "description": "Brushed-over volume contrasts with a close tapered side.",
+      "image": "assets/cuts/side-part.webp",
+      "thumbnail": "assets/cuts/side-part-portrait.jpg",
+      "frame": {
+        "x": 200.36294595897198,
+        "y": 346.1870152503252,
+        "width": 329.99641150916375,
+        "height": 404.67389784984533,
+        "angle": 0.020804981801112215
+      },
+      "source": "https://www.pexels.com/photo/220453/"
+    }
+  ]
+}
